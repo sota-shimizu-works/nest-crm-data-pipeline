@@ -1,0 +1,10 @@
+{
+  "name": "@apps/cli",
+  "private": true,
+  "version": "0.0.1",
+  "scripts": {
+    "build": "echo 'cli build not implemented'",
+    "dev": "echo 'cli dev not implemented'",
+    "lint": "echo 'cli lint not implemented'"
+  }
+}
